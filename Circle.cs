@@ -19,7 +19,7 @@ namespace OOP_Lab4
         public override void HideDrawingBackGround(Graphics g)
         {
             
-            g.DrawEllipse(new Pen(Color.White), x - radius, y - radius, radius * 2, radius * 2);
+            g.DrawEllipse(Pens.White, x - radius, y - radius, radius * 2, radius * 2);
         }
     }
 }
